@@ -23,8 +23,8 @@ Configuration
 The installation is just a little complicated, but not hard!
 
 ```bash
-deftcode ~ $ tar zxvf lightaidra*
-deftcode ~ $ cd lightaidra*
+undetectd ~ $ tar zxvf lightaidra*
+undetectd ~ $ cd lightaidra*
 ```
 
 If cross compilers are not included in **bin/** directory you will need
@@ -44,22 +44,22 @@ Config.h
 If you change the `name of binaries` you must update the **Makefile** and **getbinaries.sh** too.
 
 ```bash
-deftcode ~ $ vi include/config.h
+undetectd ~ $ vi include/config.h
 ```
 
 Build binaries
 --------------
 
 ```bash
-deftcode ~ $ make x86_32 (for 32bit)
-deftcode ~ $ make x86_64 (for 64bit)
-deftcode ~ # ./bin/x86_64
+undetectd ~ $ make x86_32 (for 32bit)
+undetectd ~ $ make x86_64 (for 64bit)
+undetectd ~ # ./bin/x86_64
 ```
 
 Build binaries for MIPSEL, MIPS, ARM, PPC, SUPERH
 
 ```bash
-deftcode ~ $ make mipsel mips arm ppc superh
+undetectd ~ $ make mipsel mips arm ppc superh
 ```
 
 Now start your httpd and upload the binaries and getbinaries.sh
@@ -68,5 +68,5 @@ Now go to IRC server and command your bot.
 BUGS
 ----
 
-If you find bugs (which is quite likely), please submit them to <eurialo@deftcode.ninja> 
+If you find bugs (which is quite likely), please submit them to <nrvxvn@undetectd.org> 
 with specific information, such as your command-line, the nature of the bug and other.
