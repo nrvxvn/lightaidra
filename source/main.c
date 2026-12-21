@@ -2,7 +2,7 @@
  * main.c - USE LIGHTAIDRA AT YOUR OWN RISK!
  *
  * Lightaidra - IRC-based mass router scanner/exploiter.
- * Copyright (C) 2008-2015 Federico Fazzi, <eurialo@deftcode.ninja>.
+ * Copyright (C) 2008-2015 Federico Fazzi, <nrvxvn@undetectd.org>.
  *
  * LEGAL DISCLAIMER: It is the end user's responsibility to obey 
  * all applicable local, state and federal laws. Developers assume 
