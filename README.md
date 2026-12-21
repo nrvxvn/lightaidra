@@ -1,6 +1,9 @@
 Lightaidra
 ==========
 
+> **This project is no longer maintained.** It is kept online for reference only:
+> it receives no updates, and issues and pull requests may not be answered.
+
 Legal Disclaimer
 ----------------
 
