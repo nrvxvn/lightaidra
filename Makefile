@@ -1,5 +1,5 @@
 # Makefile -  Lightaidra version 0x2012
-# Copyright (C) 2008-2015 Federico Fazzi, <eurialo@deftcode.ninja>.
+# Copyright (C) 2008-2015 Federico Fazzi, <nrvxvn@undetectd.org>.
 #
 # LEGAL DISCLAIMER: It is the end user's responsibility to obey 
 # all applicable local, state and federal laws. Developers assume 
